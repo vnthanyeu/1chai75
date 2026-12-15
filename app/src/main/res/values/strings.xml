@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">1chai65</string>
+    <string name="btn_online">Online</string>
+    <string name="btn_offline">Offline</string>
+    <string name="btn_chat">Chat</string>
+    <string name="btn_clear_offline">Xóa nhạc đã lưu</string>
+    <string name="btn_add_music">＋ Thêm nhạc</string>
+    <string name="playlist_title">Danh sách phát</string>
+    <string name="source_online">Nhạc online • SoundCloud</string>
+    <string name="source_offline">Nhạc offline</string>
+    <string name="loading_playlist">ĐANG TẢI PLAYLIST...</string>
+    <string name="connecting_soundcloud">Đang kết nối danh sách nhạc từ SoundCloud...</string>
+    <string name="ticker_message">Sếp đang nghe nhạc được tạo bởi 1chai65 • Chúc bạn có những phút giây thư giãn tuyệt vời ==))</string>
+    <string name="chat_room_title">Phòng chat chung</string>
+    <string name="chat_online_users">Đang online</string>
+    <string name="chat_input_hint">Nhập tin nhắn...</string>
+    <string name="chat_nick_hint">Tên</string>
+    <string name="chat_send">Gửi</string>
+    <string name="mode_sequential">Tuần tự</string>
+    <string name="mode_shuffle">Ngẫu nhiên</string>
+    <string name="mode_repeat_all">Lặp tất cả</string>
+    <string name="mode_repeat_one">Lặp 1 bài</string>
+    <string name="social_apk">Tải APK</string>
+    <string name="social_facebook">Facebook</string>
+    <string name="social_tiktok">TikTok</string>
+    <string name="social_zalo">Zalo</string>
+    <string name="cd_shuffle">Phát ngẫu nhiên</string>
+    <string name="cd_previous">Bài trước</string>
+    <string name="cd_play_pause">Phát hoặc tạm dừng</string>
+    <string name="cd_next">Bài tiếp theo</string>
+    <string name="cd_repeat">Chế độ lặp lại</string>
+    <string name="cd_playlist">Mở hoặc đóng danh sách phát</string>
+    <string name="cd_close">Đóng</string>
+    <string name="cd_emoticon">Biểu tượng cảm xúc</string>
+    <string name="cd_mic">Ghi âm tin nhắn thoại</string>
+</resources>

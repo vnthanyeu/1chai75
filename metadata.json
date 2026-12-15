@@ -1,0 +1,6 @@
+{
+  "name": "1chai65",
+  "description": "Trình phát nhạc chill phong cách neon với đĩa vinyl, sóng nhạc vòng tròn, phát online/offline và phòng chat chung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
